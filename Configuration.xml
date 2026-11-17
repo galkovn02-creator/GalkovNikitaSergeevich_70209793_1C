@@ -215,6 +215,7 @@
 			<Catalog>МоделиОборудования</Catalog>
 			<Catalog>ВидыДокументации</Catalog>
 			<Catalog>ТехническиеМатериалы</Catalog>
+			<DataProcessor>ПоискТехническихМатериалов</DataProcessor>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>

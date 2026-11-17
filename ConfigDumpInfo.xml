@@ -18,10 +18,13 @@
 		</Metadata>
 		<Metadata name="Catalog.ТехническиеМатериалы.Form.ФормаЭлемента" id="621a9156-3927-4b12-86c6-d1f023f85fe4" configVersion="a5d14249eebb8b40817e8bd995d4380d00000000"/>
 		<Metadata name="Catalog.ТехническиеМатериалы.Form.ФормаЭлемента.Form" id="621a9156-3927-4b12-86c6-d1f023f85fe4.0" configVersion="784986a92955c14497cd64b7e4878a4300000000"/>
-		<Metadata name="Configuration.ГальковНикитаСергеевич_70209793" id="7e3b3986-cce7-4e0e-bebc-74612e7dd731" configVersion="5af053e3052c414fa32d1cfd6a4fc38600000000"/>
+		<Metadata name="Configuration.ГальковНикитаСергеевич_70209793" id="7e3b3986-cce7-4e0e-bebc-74612e7dd731" configVersion="41b8c7875d65a24283d890b5302f979b00000000"/>
+		<Metadata name="DataProcessor.ПоискТехническихМатериалов" id="67ba5ed8-7a2a-4735-b425-cda927bfb657" configVersion="ad168255b2d679409f791fc0a4dfc80200000000"/>
+		<Metadata name="DataProcessor.ПоискТехническихМатериалов.Form.ФормаОбработки" id="f5b28025-0e4e-4ad8-9642-06077a02d8d4" configVersion="fbe641d4625b05408bc9465771536afb00000000"/>
+		<Metadata name="DataProcessor.ПоискТехническихМатериалов.Form.ФормаОбработки.Form" id="f5b28025-0e4e-4ad8-9642-06077a02d8d4.0" configVersion="e009e548fcf4a545894ef09def2bcb3800000000"/>
 		<Metadata name="Language.Русский" id="90947e11-1407-4f1a-9bf8-35a69a700a9c" configVersion="ae4532be3827fe40a01a748d9ee7df6c00000000"/>
 		<Metadata name="Subsystem.Администрирование" id="d8a4acd5-d3cc-4b38-8d71-0fb0284ee3a3" configVersion="dad9b44752880a48a85152d4434b751900000000"/>
-		<Metadata name="Subsystem.БиблиотекаДокументов" id="a4cd08f8-dadc-4207-b054-43d3906523dd" configVersion="6cbfc52c289bc04390df3df39b01473000000000"/>
+		<Metadata name="Subsystem.БиблиотекаДокументов" id="a4cd08f8-dadc-4207-b054-43d3906523dd" configVersion="9bd72d059df2664d9f963ce65367675600000000"/>
 		<Metadata name="Subsystem.КаталогОборудования" id="a475e567-b22c-4794-8eaf-b8c749883b90" configVersion="a503bf7b68435547bb53d2ded6fba49800000000"/>
 		<Metadata name="Subsystem.УчетФонда" id="ca9c3414-ec2f-4cdc-b331-45e31ef212cd" configVersion="c5199b76146d1a478df4361f39029c2c00000000"/>
 	</ConfigVersions>
