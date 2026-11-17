@@ -1,0 +1,7 @@
+# Source repository only; database backups and attachments live separately.
+*.dt
+*.cf
+*.1CD
+*.pdf
+*.tmp
+~$*

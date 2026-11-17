@@ -1,0 +1,166 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.11">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<ChildItems>
+			<Button name="ФормаЗагрузитьPDF" id="38">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.ЗагрузитьPDF</CommandName>
+				<ExtendedTooltip name="ФормаЗагрузитьPDFРасширеннаяПодсказка" id="39"/>
+			</Button>
+			<Button name="ФормаОткрытьPDF" id="40">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.ОткрытьPDF</CommandName>
+				<ExtendedTooltip name="ФормаОткрытьPDFРасширеннаяПодсказка" id="41"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="BeforeWriteAtServer">ПередЗаписьюНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="Код" id="1">
+			<DataPath>Объект.Code</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="КодКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="КодРасширеннаяПодсказка" id="3"/>
+		</InputField>
+		<InputField name="Наименование" id="4">
+			<DataPath>Объект.Description</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="НаименованиеКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="6"/>
+		</InputField>
+		<InputField name="Родитель" id="7">
+			<DataPath>Объект.Parent</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="РодительКонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="РодительРасширеннаяПодсказка" id="9"/>
+		</InputField>
+		<InputField name="ВидДокументации" id="10">
+			<DataPath>Объект.ВидДокументации</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ВидДокументацииКонтекстноеМеню" id="11"/>
+			<ExtendedTooltip name="ВидДокументацииРасширеннаяПодсказка" id="12"/>
+		</InputField>
+		<InputField name="Бренд" id="13">
+			<DataPath>Объект.Бренд</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="БрендКонтекстноеМеню" id="14"/>
+			<ExtendedTooltip name="БрендРасширеннаяПодсказка" id="15"/>
+		</InputField>
+		<InputField name="ИмяФайла" id="16">
+			<DataPath>Объект.ИмяФайла</DataPath>
+			<ReadOnly>true</ReadOnly>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ИмяФайлаКонтекстноеМеню" id="17"/>
+			<ExtendedTooltip name="ИмяФайлаРасширеннаяПодсказка" id="18"/>
+		</InputField>
+		<Table name="Модели" id="19">
+			<Representation>List</Representation>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<DataPath>Объект.Модели</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="МоделиКонтекстноеМеню" id="20"/>
+			<AutoCommandBar name="МоделиКоманднаяПанель" id="21"/>
+			<ExtendedTooltip name="МоделиРасширеннаяПодсказка" id="22"/>
+			<SearchStringAddition name="МоделиСтрокаПоиска" id="23">
+				<AdditionSource>
+					<Item>Модели</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="МоделиСтрокаПоискаКонтекстноеМеню" id="24"/>
+				<ExtendedTooltip name="МоделиСтрокаПоискаРасширеннаяПодсказка" id="25"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="МоделиСостояниеПросмотра" id="26">
+				<AdditionSource>
+					<Item>Модели</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="МоделиСостояниеПросмотраКонтекстноеМеню" id="27"/>
+				<ExtendedTooltip name="МоделиСостояниеПросмотраРасширеннаяПодсказка" id="28"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="МоделиУправлениеПоиском" id="29">
+				<AdditionSource>
+					<Item>Модели</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="МоделиУправлениеПоискомКонтекстноеМеню" id="30"/>
+				<ExtendedTooltip name="МоделиУправлениеПоискомРасширеннаяПодсказка" id="31"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="МоделиНомерСтроки" id="32">
+					<DataPath>Объект.Модели.LineNumber</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="МоделиНомерСтрокиКонтекстноеМеню" id="33"/>
+					<ExtendedTooltip name="МоделиНомерСтрокиРасширеннаяПодсказка" id="34"/>
+				</LabelField>
+				<InputField name="МоделиМодель" id="35">
+					<DataPath>Объект.Модели.Модель</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="МоделиМодельКонтекстноеМеню" id="36"/>
+					<ExtendedTooltip name="МоделиМодельРасширеннаяПодсказка" id="37"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:CatalogObject.ТехническиеМатериалы</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="АдресЗагруженногоФайла" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Адрес загруженного файла</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ЗагрузитьPDF" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Загрузить PDF</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Загрузить PDF</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗагрузитьPDF</Action>
+		</Command>
+		<Command name="ОткрытьPDF" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Открыть PDF</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Открыть PDF</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОткрытьPDF</Action>
+		</Command>
+	</Commands>
+</Form>

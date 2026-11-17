@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.11">
+	<ConfigVersions>
+		<Metadata name="Catalog.Бренды" id="a44ea429-b953-4689-82bb-17eaa945f284" configVersion="daaca0c77a35d74297284ea748b3590400000000"/>
+		<Metadata name="Catalog.ВидыДокументации" id="06698b7e-08e0-48b7-bca2-a25168d3db10" configVersion="ae47a29f13e9a04ea34f1ee3f57aeb7b00000000"/>
+		<Metadata name="Catalog.ВидыОборудования" id="5d031c87-c294-47c0-8eb8-7ab7009b127e" configVersion="da082174f0a28e40ab96d9587702839c00000000"/>
+		<Metadata name="Catalog.МоделиОборудования" id="aec349f2-271c-47c8-a2db-1115be383137" configVersion="69578a0106295d409a47709d1425f32100000000">
+			<Metadata name="Catalog.МоделиОборудования.Attribute.ВидОборудования" id="7908f184-b30a-4740-b00c-3edcf091b6ec"/>
+			<Metadata name="Catalog.МоделиОборудования.Attribute.Бренд" id="a4bba8e1-106b-4d8c-ac78-3c8ef39bed27"/>
+		</Metadata>
+		<Metadata name="Catalog.ТехническиеМатериалы" id="67722425-6192-47bc-85f3-b7d36d2e5bd2" configVersion="baca6b8717f5c1438a837f18a34280c500000000">
+			<Metadata name="Catalog.ТехническиеМатериалы.Attribute.ДанныеФайла" id="0dda7207-a3ee-47ec-a5d8-228fc4e7c911"/>
+			<Metadata name="Catalog.ТехническиеМатериалы.Attribute.ВидДокументации" id="3ec92483-9f93-4263-868c-839b46aab2e4"/>
+			<Metadata name="Catalog.ТехническиеМатериалы.TabularSection.Модели.Attribute.Модель" id="484537c9-a186-4ef1-86fd-380629b3e604"/>
+			<Metadata name="Catalog.ТехническиеМатериалы.Attribute.Бренд" id="56dccda0-c053-4ba8-8061-f2037ff3976b"/>
+			<Metadata name="Catalog.ТехническиеМатериалы.TabularSection.Модели" id="6fe209df-7bfb-45f5-bf30-00c7a40bfd6d"/>
+			<Metadata name="Catalog.ТехническиеМатериалы.Attribute.ИмяФайла" id="e36a6f36-a0b3-4f4b-ba12-d30317200c84"/>
+		</Metadata>
+		<Metadata name="Catalog.ТехническиеМатериалы.Form.ФормаЭлемента" id="621a9156-3927-4b12-86c6-d1f023f85fe4" configVersion="a5d14249eebb8b40817e8bd995d4380d00000000"/>
+		<Metadata name="Catalog.ТехническиеМатериалы.Form.ФормаЭлемента.Form" id="621a9156-3927-4b12-86c6-d1f023f85fe4.0" configVersion="784986a92955c14497cd64b7e4878a4300000000"/>
+		<Metadata name="Configuration.ГальковНикитаСергеевич_70209793" id="7e3b3986-cce7-4e0e-bebc-74612e7dd731" configVersion="5af053e3052c414fa32d1cfd6a4fc38600000000"/>
+		<Metadata name="Language.Русский" id="90947e11-1407-4f1a-9bf8-35a69a700a9c" configVersion="ae4532be3827fe40a01a748d9ee7df6c00000000"/>
+		<Metadata name="Subsystem.Администрирование" id="d8a4acd5-d3cc-4b38-8d71-0fb0284ee3a3" configVersion="dad9b44752880a48a85152d4434b751900000000"/>
+		<Metadata name="Subsystem.БиблиотекаДокументов" id="a4cd08f8-dadc-4207-b054-43d3906523dd" configVersion="6cbfc52c289bc04390df3df39b01473000000000"/>
+		<Metadata name="Subsystem.КаталогОборудования" id="a475e567-b22c-4794-8eaf-b8c749883b90" configVersion="a503bf7b68435547bb53d2ded6fba49800000000"/>
+		<Metadata name="Subsystem.УчетФонда" id="ca9c3414-ec2f-4cdc-b331-45e31ef212cd" configVersion="c5199b76146d1a478df4361f39029c2c00000000"/>
+	</ConfigVersions>
+</ConfigDumpInfo>
