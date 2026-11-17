@@ -19,6 +19,7 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ТехническиеМатериалы</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">DataProcessor.ПоискТехническихМатериалов</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Report.КаталогТехническихМатериалов</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Report.ОбеспеченностьМоделейДокументацией</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>

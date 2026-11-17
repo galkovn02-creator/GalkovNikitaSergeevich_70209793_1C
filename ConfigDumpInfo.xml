@@ -18,7 +18,7 @@
 		</Metadata>
 		<Metadata name="Catalog.ТехническиеМатериалы.Form.ФормаЭлемента" id="621a9156-3927-4b12-86c6-d1f023f85fe4" configVersion="5a0eb3e5c686c340924d9f98648794f200000000"/>
 		<Metadata name="Catalog.ТехническиеМатериалы.Form.ФормаЭлемента.Form" id="621a9156-3927-4b12-86c6-d1f023f85fe4.0" configVersion="dc9fa1bb6d715c4e8332836e8c2b795c00000000"/>
-		<Metadata name="Configuration.ГальковНикитаСергеевич_70209793" id="7e3b3986-cce7-4e0e-bebc-74612e7dd731" configVersion="f6cee64a9685484882fa28e27c113dc700000000"/>
+		<Metadata name="Configuration.ГальковНикитаСергеевич_70209793" id="7e3b3986-cce7-4e0e-bebc-74612e7dd731" configVersion="a0b3b97c71447b4db035649881ebc2fd00000000"/>
 		<Metadata name="DataProcessor.ПоискТехническихМатериалов" id="67ba5ed8-7a2a-4735-b425-cda927bfb657" configVersion="ad168255b2d679409f791fc0a4dfc80200000000"/>
 		<Metadata name="DataProcessor.ПоискТехническихМатериалов.Form.ФормаОбработки" id="f5b28025-0e4e-4ad8-9642-06077a02d8d4" configVersion="fbe641d4625b05408bc9465771536afb00000000"/>
 		<Metadata name="DataProcessor.ПоискТехническихМатериалов.Form.ФормаОбработки.Form" id="f5b28025-0e4e-4ad8-9642-06077a02d8d4.0" configVersion="e009e548fcf4a545894ef09def2bcb3800000000"/>
@@ -26,8 +26,11 @@
 		<Metadata name="Report.КаталогТехническихМатериалов" id="85d8a27b-d16d-43db-b3d7-865ac773dc4b" configVersion="c88d570d37bbca4c8b70d1c86f1aaf7c00000000"/>
 		<Metadata name="Report.КаталогТехническихМатериалов.Template.ОсновнаяСхемаКомпоновкиДанных" id="555b85f4-6c1a-451d-b16f-3617021cb315" configVersion="e0839e3e72fd2a4cb46d107a6e87732200000000"/>
 		<Metadata name="Report.КаталогТехническихМатериалов.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="555b85f4-6c1a-451d-b16f-3617021cb315.0" configVersion="79714f0f5be057478b02d39bfcd633de00000000"/>
+		<Metadata name="Report.ОбеспеченностьМоделейДокументацией" id="ae6b9614-39ad-420a-afbf-08a821875ef0" configVersion="087aaa99a1c5ab4083cb5833db352c3f00000000"/>
+		<Metadata name="Report.ОбеспеченностьМоделейДокументацией.Template.ОсновнаяСхемаКомпоновкиДанных" id="60a9c1ff-48eb-4ce7-8e5d-8abf14a18a4f" configVersion="b71ca50347593842a0fc33755a1f768a00000000"/>
+		<Metadata name="Report.ОбеспеченностьМоделейДокументацией.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="60a9c1ff-48eb-4ce7-8e5d-8abf14a18a4f.0" configVersion="a1d299c70ad44347b20070be97480d2500000000"/>
 		<Metadata name="Subsystem.Администрирование" id="d8a4acd5-d3cc-4b38-8d71-0fb0284ee3a3" configVersion="dad9b44752880a48a85152d4434b751900000000"/>
-		<Metadata name="Subsystem.БиблиотекаДокументов" id="a4cd08f8-dadc-4207-b054-43d3906523dd" configVersion="67ab491faafc2d40b1a1fa8d6d0b01c700000000"/>
+		<Metadata name="Subsystem.БиблиотекаДокументов" id="a4cd08f8-dadc-4207-b054-43d3906523dd" configVersion="54a92f31f2b11e4e9a45476f01ff9b8000000000"/>
 		<Metadata name="Subsystem.КаталогОборудования" id="a475e567-b22c-4794-8eaf-b8c749883b90" configVersion="a503bf7b68435547bb53d2ded6fba49800000000"/>
 		<Metadata name="Subsystem.УчетФонда" id="ca9c3414-ec2f-4cdc-b331-45e31ef212cd" configVersion="c5199b76146d1a478df4361f39029c2c00000000"/>
 	</ConfigVersions>
