@@ -16,8 +16,8 @@
 			<Metadata name="Catalog.ТехническиеМатериалы.TabularSection.Модели" id="6fe209df-7bfb-45f5-bf30-00c7a40bfd6d"/>
 			<Metadata name="Catalog.ТехническиеМатериалы.Attribute.ИмяФайла" id="e36a6f36-a0b3-4f4b-ba12-d30317200c84"/>
 		</Metadata>
-		<Metadata name="Catalog.ТехническиеМатериалы.Form.ФормаЭлемента" id="621a9156-3927-4b12-86c6-d1f023f85fe4" configVersion="a5d14249eebb8b40817e8bd995d4380d00000000"/>
-		<Metadata name="Catalog.ТехническиеМатериалы.Form.ФормаЭлемента.Form" id="621a9156-3927-4b12-86c6-d1f023f85fe4.0" configVersion="784986a92955c14497cd64b7e4878a4300000000"/>
+		<Metadata name="Catalog.ТехническиеМатериалы.Form.ФормаЭлемента" id="621a9156-3927-4b12-86c6-d1f023f85fe4" configVersion="5a0eb3e5c686c340924d9f98648794f200000000"/>
+		<Metadata name="Catalog.ТехническиеМатериалы.Form.ФормаЭлемента.Form" id="621a9156-3927-4b12-86c6-d1f023f85fe4.0" configVersion="dc9fa1bb6d715c4e8332836e8c2b795c00000000"/>
 		<Metadata name="Configuration.ГальковНикитаСергеевич_70209793" id="7e3b3986-cce7-4e0e-bebc-74612e7dd731" configVersion="41b8c7875d65a24283d890b5302f979b00000000"/>
 		<Metadata name="DataProcessor.ПоискТехническихМатериалов" id="67ba5ed8-7a2a-4735-b425-cda927bfb657" configVersion="ad168255b2d679409f791fc0a4dfc80200000000"/>
 		<Metadata name="DataProcessor.ПоискТехническихМатериалов.Form.ФормаОбработки" id="f5b28025-0e4e-4ad8-9642-06077a02d8d4" configVersion="fbe641d4625b05408bc9465771536afb00000000"/>
