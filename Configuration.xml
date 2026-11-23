@@ -219,6 +219,7 @@
 			<Enum>СтатусыПроверкиМатериалов</Enum>
 			<Report>КаталогТехническихМатериалов</Report>
 			<Report>ОбеспеченностьМоделейДокументацией</Report>
+			<Report>КонтрольПроверкиМатериалов</Report>
 			<DataProcessor>ПоискТехническихМатериалов</DataProcessor>
 		</ChildObjects>
 	</Configuration>
