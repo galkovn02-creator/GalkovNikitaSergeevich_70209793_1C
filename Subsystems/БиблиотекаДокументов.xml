@@ -23,6 +23,7 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ИсточникиМатериалов</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Report.КонтрольПроверкиМатериалов</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Document.ПроверкаМатериала</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Report.ИсторияПроверокМатериалов</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>

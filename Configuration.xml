@@ -224,6 +224,7 @@
 			<Report>КаталогТехническихМатериалов</Report>
 			<Report>ОбеспеченностьМоделейДокументацией</Report>
 			<Report>КонтрольПроверкиМатериалов</Report>
+			<Report>ИсторияПроверокМатериалов</Report>
 			<DataProcessor>ПоискТехническихМатериалов</DataProcessor>
 		</ChildObjects>
 	</Configuration>
