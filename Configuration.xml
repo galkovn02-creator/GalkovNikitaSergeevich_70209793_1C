@@ -215,6 +215,7 @@
 			<Catalog>МоделиОборудования</Catalog>
 			<Catalog>ВидыДокументации</Catalog>
 			<Catalog>ТехническиеМатериалы</Catalog>
+			<Catalog>ИсточникиМатериалов</Catalog>
 			<Report>КаталогТехническихМатериалов</Report>
 			<Report>ОбеспеченностьМоделейДокументацией</Report>
 			<DataProcessor>ПоискТехническихМатериалов</DataProcessor>
