@@ -216,6 +216,7 @@
 			<Catalog>ВидыДокументации</Catalog>
 			<Catalog>ТехническиеМатериалы</Catalog>
 			<Catalog>ИсточникиМатериалов</Catalog>
+			<Enum>СтатусыПроверкиМатериалов</Enum>
 			<Report>КаталогТехническихМатериалов</Report>
 			<Report>ОбеспеченностьМоделейДокументацией</Report>
 			<DataProcessor>ПоискТехническихМатериалов</DataProcessor>

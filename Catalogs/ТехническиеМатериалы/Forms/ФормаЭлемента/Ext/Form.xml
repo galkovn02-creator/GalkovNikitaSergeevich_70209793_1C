@@ -70,6 +70,16 @@
 			<ContextMenu name="СсылкаНаОригиналКонтекстноеМеню" id="54"/>
 			<ExtendedTooltip name="СсылкаНаОригиналРасширеннаяПодсказка" id="55"/>
 		</InputField>
+		<InputField name="СтатусПроверки" id="58">
+			<DataPath>Объект.СтатусПроверки</DataPath>
+			<ContextMenu name="СтатусПроверкиКонтекстноеМеню" id="59"/>
+			<ExtendedTooltip name="СтатусПроверкиРасширеннаяПодсказка" id="60"/>
+		</InputField>
+		<InputField name="ДатаПроверки" id="61">
+			<DataPath>Объект.ДатаПроверки</DataPath>
+			<ContextMenu name="ДатаПроверкиКонтекстноеМеню" id="62"/>
+			<ExtendedTooltip name="ДатаПроверкиРасширеннаяПодсказка" id="63"/>
+		</InputField>
 		<InputField name="ИмяФайла" id="16">
 			<DataPath>Объект.ИмяФайла</DataPath>
 			<ReadOnly>true</ReadOnly>
