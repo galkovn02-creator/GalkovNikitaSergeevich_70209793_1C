@@ -210,6 +210,7 @@
 			<Subsystem>БиблиотекаДокументов</Subsystem>
 			<Subsystem>УчетФонда</Subsystem>
 			<Subsystem>Администрирование</Subsystem>
+			<CommonModule>ПроверкиМатериаловСервер</CommonModule>
 			<Catalog>Бренды</Catalog>
 			<Catalog>ВидыОборудования</Catalog>
 			<Catalog>МоделиОборудования</Catalog>
@@ -218,6 +219,7 @@
 			<Catalog>ИсточникиМатериалов</Catalog>
 			<Catalog>Подразделения</Catalog>
 			<Catalog>Сотрудники</Catalog>
+			<Document>ПроверкаМатериала</Document>
 			<Enum>СтатусыПроверкиМатериалов</Enum>
 			<Report>КаталогТехническихМатериалов</Report>
 			<Report>ОбеспеченностьМоделейДокументацией</Report>
