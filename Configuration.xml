@@ -210,6 +210,9 @@
 			<Subsystem>БиблиотекаДокументов</Subsystem>
 			<Subsystem>УчетФонда</Subsystem>
 			<Subsystem>Администрирование</Subsystem>
+			<Role>АдминистраторБиблиотеки</Role>
+			<Role>СпециалистБиблиотеки</Role>
+			<Role>ЧтениеБиблиотеки</Role>
 			<CommonModule>ПроверкиМатериаловСервер</CommonModule>
 			<Catalog>Бренды</Catalog>
 			<Catalog>ВидыОборудования</Catalog>
