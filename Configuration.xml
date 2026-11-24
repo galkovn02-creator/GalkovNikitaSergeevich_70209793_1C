@@ -234,6 +234,7 @@
 			<Catalog>МестаХранения</Catalog>
 			<Document>ПоступлениеФонда</Document>
 			<Document>ВыдачаФонда</Document>
+			<Document>ВозвратФонда</Document>
 			<Report>ОстаткиФонда</Report>
 			<AccumulationRegister>ОстаткиФонда</AccumulationRegister>
 			<AccumulationRegister>МатериалыУСотрудников</AccumulationRegister>
