@@ -223,11 +223,13 @@
 			<Catalog>МестаХранения</Catalog>
 			<Document>ПроверкаМатериала</Document>
 			<Document>ПоступлениеФонда</Document>
+			<Document>ВыдачаФонда</Document>
 			<Enum>СтатусыПроверкиМатериалов</Enum>
 			<Report>КаталогТехническихМатериалов</Report>
 			<Report>ОбеспеченностьМоделейДокументацией</Report>
 			<Report>КонтрольПроверкиМатериалов</Report>
 			<Report>ИсторияПроверокМатериалов</Report>
+			<Report>ОстаткиФонда</Report>
 			<DataProcessor>ПоискТехническихМатериалов</DataProcessor>
 		</ChildObjects>
 	</Configuration>

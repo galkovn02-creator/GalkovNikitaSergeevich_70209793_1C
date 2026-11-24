@@ -20,6 +20,8 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.Контрагенты</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.МестаХранения</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Document.ПоступлениеФонда</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ВыдачаФонда</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Report.ОстаткиФонда</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>
