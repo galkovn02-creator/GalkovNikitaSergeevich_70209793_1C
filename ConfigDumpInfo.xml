@@ -1,36 +1,36 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.11">
 	<ConfigVersions>
-		<Metadata name="Catalog.Бренды" id="a44ea429-b953-4689-82bb-17eaa945f284" configVersion="42b11dbe7e2f044887fd20cb6bec72f700000000"/>
-		<Metadata name="Catalog.ВидыДокументации" id="06698b7e-08e0-48b7-bca2-a25168d3db10" configVersion="f789ffec0f297d4fbeb932a4a9413baf00000000"/>
-		<Metadata name="Catalog.ВидыОборудования" id="5d031c87-c294-47c0-8eb8-7ab7009b127e" configVersion="1c0e0a8d35b3b44a97683395074de40400000000"/>
-		<Metadata name="Catalog.ИсточникиМатериалов" id="66d85650-52b8-48fc-9eee-26ed280da63b" configVersion="46584833d2c76a4391d0228ad3549c9b00000000"/>
-		<Metadata name="Catalog.Контрагенты" id="23e301f8-60ea-48f8-91cb-fa995b47abbb" configVersion="ac4c2df5e6cf07448df99677b0ea33e400000000">
+		<Metadata name="Catalog.Бренды" id="a44ea429-b953-4689-82bb-17eaa945f284" configVersion="5a239edc9d7bba4e8e05ec08d58005d600000000"/>
+		<Metadata name="Catalog.ВидыДокументации" id="06698b7e-08e0-48b7-bca2-a25168d3db10" configVersion="86b70bf63cd59146b07dea4097ec2c5600000000"/>
+		<Metadata name="Catalog.ВидыОборудования" id="5d031c87-c294-47c0-8eb8-7ab7009b127e" configVersion="8fa38efa7161b44faebaa87317b8500000000000"/>
+		<Metadata name="Catalog.ИсточникиМатериалов" id="66d85650-52b8-48fc-9eee-26ed280da63b" configVersion="c32f5bc085d83a4baf78d49076f445fc00000000"/>
+		<Metadata name="Catalog.Контрагенты" id="23e301f8-60ea-48f8-91cb-fa995b47abbb" configVersion="b957bf9eac60d54c8f03ae673965e86700000000">
 			<Metadata name="Catalog.Контрагенты.Attribute.ЭлектроннаяПочта" id="23f1fb8c-9321-450a-b1ed-b69b3ca9f1b5"/>
 			<Metadata name="Catalog.Контрагенты.Attribute.ИНН" id="25c7fff6-ef74-4516-85e7-b5c1be976a5d"/>
 			<Metadata name="Catalog.Контрагенты.Attribute.Телефон" id="2bcc1fa3-4eca-4698-8e56-0224771483e6"/>
 			<Metadata name="Catalog.Контрагенты.Attribute.Город" id="6286a56f-cf45-4d94-b471-3f1455f0c20a"/>
 		</Metadata>
-		<Metadata name="Catalog.Контрагенты.ObjectModule" id="23e301f8-60ea-48f8-91cb-fa995b47abbb.0" configVersion="9e82ad10f37ad640b467e9f9f2b3d75b00000000"/>
-		<Metadata name="Catalog.МестаХранения" id="bd98c072-562b-4eec-b17b-130e63858b71" configVersion="2ce542f2a9da174098ee8cd037d5489f00000000">
+		<Metadata name="Catalog.Контрагенты.ObjectModule" id="23e301f8-60ea-48f8-91cb-fa995b47abbb.0" configVersion="89a796be4216fb46bc5b8e5f469bfd9b00000000"/>
+		<Metadata name="Catalog.МестаХранения" id="bd98c072-562b-4eec-b17b-130e63858b71" configVersion="b50ce2727200dd42944b689702a6df8100000000">
 			<Metadata name="Catalog.МестаХранения.Attribute.Назначение" id="049dc825-9833-42ac-a1a4-c7c5aee5d16b"/>
 			<Metadata name="Catalog.МестаХранения.Attribute.Ответственный" id="7816ba60-a84d-41ad-a3e4-cb8c07d1d75f"/>
 			<Metadata name="Catalog.МестаХранения.Attribute.Адрес" id="f894c211-c603-4109-a990-6c8e6f7f796c"/>
 		</Metadata>
-		<Metadata name="Catalog.МестаХранения.ObjectModule" id="bd98c072-562b-4eec-b17b-130e63858b71.0" configVersion="6d0d67bc896b464ca1f78922c5b045ff00000000"/>
-		<Metadata name="Catalog.МоделиОборудования" id="aec349f2-271c-47c8-a2db-1115be383137" configVersion="77152912510e8a4ab7eb936944fe164200000000">
+		<Metadata name="Catalog.МестаХранения.ObjectModule" id="bd98c072-562b-4eec-b17b-130e63858b71.0" configVersion="de68af27b2732946ad63c59372a8c4e800000000"/>
+		<Metadata name="Catalog.МоделиОборудования" id="aec349f2-271c-47c8-a2db-1115be383137" configVersion="782e7e96f6df054d95c09470d1f404e900000000">
 			<Metadata name="Catalog.МоделиОборудования.Attribute.ВидОборудования" id="7908f184-b30a-4740-b00c-3edcf091b6ec"/>
 			<Metadata name="Catalog.МоделиОборудования.Attribute.Бренд" id="a4bba8e1-106b-4d8c-ac78-3c8ef39bed27"/>
 		</Metadata>
-		<Metadata name="Catalog.Подразделения" id="618b7e6b-3f30-4bad-a360-c7eeb89286dc" configVersion="64ba04cc6d6bcf40b4bc3631113c591b00000000"/>
-		<Metadata name="Catalog.Подразделения.ObjectModule" id="618b7e6b-3f30-4bad-a360-c7eeb89286dc.0" configVersion="49fa82d868522049941a375816f09e8a00000000"/>
-		<Metadata name="Catalog.Сотрудники" id="3b7231df-6a1b-4ee3-b247-a7f9382a20bb" configVersion="4e65f67b1074064aacb71622194d649100000000">
+		<Metadata name="Catalog.Подразделения" id="618b7e6b-3f30-4bad-a360-c7eeb89286dc" configVersion="eddb4182df946341b2c912f5effa298900000000"/>
+		<Metadata name="Catalog.Подразделения.ObjectModule" id="618b7e6b-3f30-4bad-a360-c7eeb89286dc.0" configVersion="5937b72f2b404f49a982879c8c6dbf6300000000"/>
+		<Metadata name="Catalog.Сотрудники" id="3b7231df-6a1b-4ee3-b247-a7f9382a20bb" configVersion="d8bcbfb4674a2a43ba8e137167da2b3e00000000">
 			<Metadata name="Catalog.Сотрудники.Attribute.Должность" id="13e14628-9ae7-4ef3-bd4b-90932dcb9f2d"/>
 			<Metadata name="Catalog.Сотрудники.Attribute.Подразделение" id="c82bb29d-882d-42f3-ba6f-adfd7a3780d3"/>
 			<Metadata name="Catalog.Сотрудники.Attribute.НеАктивен" id="e700f961-841d-46c7-bf77-182bd433baf1"/>
 		</Metadata>
-		<Metadata name="Catalog.Сотрудники.ObjectModule" id="3b7231df-6a1b-4ee3-b247-a7f9382a20bb.0" configVersion="031c04f2e74d754aa07fb92cdd44bc9700000000"/>
-		<Metadata name="Catalog.ТехническиеМатериалы" id="67722425-6192-47bc-85f3-b7d36d2e5bd2" configVersion="844e24589579fd4e960e83ba2118d21000000000">
+		<Metadata name="Catalog.Сотрудники.ObjectModule" id="3b7231df-6a1b-4ee3-b247-a7f9382a20bb.0" configVersion="52baeec12845264a852589660efec4ea00000000"/>
+		<Metadata name="Catalog.ТехническиеМатериалы" id="67722425-6192-47bc-85f3-b7d36d2e5bd2" configVersion="940f062609ce2f449d57e951daa33a1100000000">
 			<Metadata name="Catalog.ТехническиеМатериалы.Attribute.ДанныеФайла" id="0dda7207-a3ee-47ec-a5d8-228fc4e7c911"/>
 			<Metadata name="Catalog.ТехническиеМатериалы.Attribute.ВидДокументации" id="3ec92483-9f93-4263-868c-839b46aab2e4"/>
 			<Metadata name="Catalog.ТехническиеМатериалы.TabularSection.Модели.Attribute.Модель" id="484537c9-a186-4ef1-86fd-380629b3e604"/>
@@ -43,44 +43,56 @@
 			<Metadata name="Catalog.ТехническиеМатериалы.Attribute.СостояниеДоПроверок" id="e29b56b2-8ed3-4984-9919-fbb8b59cc8ea"/>
 			<Metadata name="Catalog.ТехническиеМатериалы.Attribute.ИмяФайла" id="e36a6f36-a0b3-4f4b-ba12-d30317200c84"/>
 		</Metadata>
-		<Metadata name="Catalog.ТехническиеМатериалы.Form.ФормаЭлемента" id="621a9156-3927-4b12-86c6-d1f023f85fe4" configVersion="deefa194130b3c4f8ebce533e07e7eaa00000000"/>
-		<Metadata name="Catalog.ТехническиеМатериалы.Form.ФормаЭлемента.Form" id="621a9156-3927-4b12-86c6-d1f023f85fe4.0" configVersion="f24961fdb884744a884d01132aaf540800000000"/>
-		<Metadata name="Catalog.ТехническиеМатериалы.ObjectModule" id="67722425-6192-47bc-85f3-b7d36d2e5bd2.0" configVersion="0c05f6864ef1584196931e1b0d3d22c400000000"/>
-		<Metadata name="CommonModule.ПроверкиМатериаловСервер" id="4c17b04e-32c6-49dc-8cb7-e39a4e1ca820" configVersion="9e88d6252e36ee4a95ef163e35bdea5000000000"/>
-		<Metadata name="CommonModule.ПроверкиМатериаловСервер.Module" id="4c17b04e-32c6-49dc-8cb7-e39a4e1ca820.0" configVersion="a89b3e2016cde94fb1034463c69cf03e00000000"/>
-		<Metadata name="Configuration.ГальковНикитаСергеевич_70209793" id="7e3b3986-cce7-4e0e-bebc-74612e7dd731" configVersion="a23b768f818b134d8405ee739a5daa7d00000000"/>
-		<Metadata name="DataProcessor.ПоискТехническихМатериалов" id="67ba5ed8-7a2a-4735-b425-cda927bfb657" configVersion="4d711f00117c6a4b97a29c3633736b7d00000000"/>
-		<Metadata name="DataProcessor.ПоискТехническихМатериалов.Form.ФормаОбработки" id="f5b28025-0e4e-4ad8-9642-06077a02d8d4" configVersion="bfe41a5ec1db7740896ef38ba1c7c3cf00000000"/>
-		<Metadata name="DataProcessor.ПоискТехническихМатериалов.Form.ФормаОбработки.Form" id="f5b28025-0e4e-4ad8-9642-06077a02d8d4.0" configVersion="1d20348b82887f4b8e843a452c5b522100000000"/>
-		<Metadata name="Document.ПроверкаМатериала" id="0bb2e05a-0b12-43eb-bd6b-b463df5c96fb" configVersion="17f2e9add9ba864693f5c188d95fee2100000000">
+		<Metadata name="Catalog.ТехническиеМатериалы.Form.ФормаЭлемента" id="621a9156-3927-4b12-86c6-d1f023f85fe4" configVersion="ae0780cabeff65499e08c4b0903d775500000000"/>
+		<Metadata name="Catalog.ТехническиеМатериалы.Form.ФормаЭлемента.Form" id="621a9156-3927-4b12-86c6-d1f023f85fe4.0" configVersion="a819c31effb16d448aed31c0e2c4b26c00000000"/>
+		<Metadata name="Catalog.ТехническиеМатериалы.ObjectModule" id="67722425-6192-47bc-85f3-b7d36d2e5bd2.0" configVersion="d1dae1503f02304297217787f8318da800000000"/>
+		<Metadata name="CommonModule.ПроверкиМатериаловСервер" id="4c17b04e-32c6-49dc-8cb7-e39a4e1ca820" configVersion="bb11b23797235549b984b7828fac58fc00000000"/>
+		<Metadata name="CommonModule.ПроверкиМатериаловСервер.Module" id="4c17b04e-32c6-49dc-8cb7-e39a4e1ca820.0" configVersion="b2193bf10b1d2447b381378708e385f700000000"/>
+		<Metadata name="Configuration.ГальковНикитаСергеевич_70209793" id="7e3b3986-cce7-4e0e-bebc-74612e7dd731" configVersion="364bfd529416a14395a05f500a7f58cc00000000"/>
+		<Metadata name="DataProcessor.ПоискТехническихМатериалов" id="67ba5ed8-7a2a-4735-b425-cda927bfb657" configVersion="a98ae51625f82e4db40d13b7c584d30e00000000"/>
+		<Metadata name="DataProcessor.ПоискТехническихМатериалов.Form.ФормаОбработки" id="f5b28025-0e4e-4ad8-9642-06077a02d8d4" configVersion="938c3ce292c947418ac887e981e103ad00000000"/>
+		<Metadata name="DataProcessor.ПоискТехническихМатериалов.Form.ФормаОбработки.Form" id="f5b28025-0e4e-4ad8-9642-06077a02d8d4.0" configVersion="413098ad3b250c4c8e4026d679ade9a300000000"/>
+		<Metadata name="Document.ПоступлениеФонда" id="7710a9df-0224-4639-9d7e-0509d467cd08" configVersion="76a32e46da3bd44f8ab0f132e8985ad300000000">
+			<Metadata name="Document.ПоступлениеФонда.TabularSection.Материалы.Attribute.ТехническийМатериал" id="0f71a1bb-8d7b-4975-bac8-88a6af8827ee"/>
+			<Metadata name="Document.ПоступлениеФонда.TabularSection.Материалы" id="420af860-4afc-40ed-b12c-4354c9fd7426"/>
+			<Metadata name="Document.ПоступлениеФонда.Attribute.МестоХранения" id="4bc850b2-b6a5-45a7-86e2-1c92fec470d3"/>
+			<Metadata name="Document.ПоступлениеФонда.Attribute.Ответственный" id="54080ba7-4401-4192-a2fd-2e092520c09e"/>
+			<Metadata name="Document.ПоступлениеФонда.Attribute.Основание" id="67e4fc07-4063-43a8-92a2-50f4a8530765"/>
+			<Metadata name="Document.ПоступлениеФонда.TabularSection.Материалы.Attribute.Количество" id="aaae523d-9a59-4f10-bcad-dc32ed008e61"/>
+			<Metadata name="Document.ПоступлениеФонда.TabularSection.Материалы.Attribute.НомерПартии" id="c5a4669c-044d-46de-8d65-8e50fcd8f8b6"/>
+			<Metadata name="Document.ПоступлениеФонда.TabularSection.Материалы.Attribute.МодельОборудования" id="e7eb5f6f-ff06-40cb-a5d7-5a5b0762bba7"/>
+			<Metadata name="Document.ПоступлениеФонда.Attribute.Контрагент" id="fd80b12d-b203-411f-9ee3-b8d1110bd67d"/>
+		</Metadata>
+		<Metadata name="Document.ПоступлениеФонда.ObjectModule" id="7710a9df-0224-4639-9d7e-0509d467cd08.0" configVersion="25313522486106439ed62db87256fe1000000000"/>
+		<Metadata name="Document.ПроверкаМатериала" id="0bb2e05a-0b12-43eb-bd6b-b463df5c96fb" configVersion="af2236de207cfd419a8153c47980a9ad00000000">
 			<Metadata name="Document.ПроверкаМатериала.Attribute.Подразделение" id="38bccdb4-0550-4590-a7bb-c259487f2787"/>
 			<Metadata name="Document.ПроверкаМатериала.Attribute.Проверил" id="46b3a486-255f-4ec4-8094-09906d026320"/>
 			<Metadata name="Document.ПроверкаМатериала.Attribute.Результат" id="8752b3ec-5d4e-449e-89f7-8df6c9e27a3f"/>
 			<Metadata name="Document.ПроверкаМатериала.Attribute.Материал" id="b09cbfc6-9c47-4b48-bdc2-d6a909f890c0"/>
 			<Metadata name="Document.ПроверкаМатериала.Attribute.Замечания" id="df70d1c5-9c38-4b02-8283-3efa53a616da"/>
 		</Metadata>
-		<Metadata name="Document.ПроверкаМатериала.ObjectModule" id="0bb2e05a-0b12-43eb-bd6b-b463df5c96fb.0" configVersion="1da9f18978efd4438271025c785f7efd00000000"/>
-		<Metadata name="Enum.СтатусыПроверкиМатериалов" id="d0b7312a-da38-4d96-9068-f4b52f000e27" configVersion="38ca0439afe26849854ea6e4619a506200000000">
+		<Metadata name="Document.ПроверкаМатериала.ObjectModule" id="0bb2e05a-0b12-43eb-bd6b-b463df5c96fb.0" configVersion="2b2b41d989cef4448da73dd71e606db200000000"/>
+		<Metadata name="Enum.СтатусыПроверкиМатериалов" id="d0b7312a-da38-4d96-9068-f4b52f000e27" configVersion="fccf8d3f4e185f4696504a95a9aa9ca300000000">
 			<Metadata name="Enum.СтатусыПроверкиМатериалов.EnumValue.Проверен" id="301b3d63-5ed4-43d9-bff4-4de0f1612805"/>
 			<Metadata name="Enum.СтатусыПроверкиМатериалов.EnumValue.ТребуетОбновления" id="4bd84d89-d4cf-4ba2-a963-22bb6a67b93c"/>
 			<Metadata name="Enum.СтатусыПроверкиМатериалов.EnumValue.НеПроверен" id="697c52df-8687-4b2a-b414-b31c79b8801d"/>
 		</Metadata>
-		<Metadata name="Language.Русский" id="90947e11-1407-4f1a-9bf8-35a69a700a9c" configVersion="e08851e191fcb0489fb8b3464115bd4800000000"/>
-		<Metadata name="Report.ИсторияПроверокМатериалов" id="9ff73d36-3126-46c8-88cf-314e9407d824" configVersion="6204270c020509449a26932cabe1fdb500000000"/>
-		<Metadata name="Report.ИсторияПроверокМатериалов.Template.ОсновнаяСхемаКомпоновкиДанных" id="8d250f64-38d1-4579-adce-0168223aebbf" configVersion="40d6f7361ab7044db79e50878d7af3b900000000"/>
-		<Metadata name="Report.ИсторияПроверокМатериалов.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="8d250f64-38d1-4579-adce-0168223aebbf.0" configVersion="799769c4b50eff4f9391af630e76a3f600000000"/>
-		<Metadata name="Report.КаталогТехническихМатериалов" id="85d8a27b-d16d-43db-b3d7-865ac773dc4b" configVersion="4100b54d5f56d0409606a803ccf8305d00000000"/>
-		<Metadata name="Report.КаталогТехническихМатериалов.Template.ОсновнаяСхемаКомпоновкиДанных" id="555b85f4-6c1a-451d-b16f-3617021cb315" configVersion="8f9cef4d7412ab48bc1cf77e1f43d81900000000"/>
-		<Metadata name="Report.КаталогТехническихМатериалов.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="555b85f4-6c1a-451d-b16f-3617021cb315.0" configVersion="3db3eac3b7c5144f86a9e4532504d4a400000000"/>
-		<Metadata name="Report.КонтрольПроверкиМатериалов" id="b9bbb3e8-b2cb-4d9f-9565-ac1b062e4bfc" configVersion="8ac11005d7828d458c6b28a4d827c14300000000"/>
-		<Metadata name="Report.КонтрольПроверкиМатериалов.Template.ОсновнаяСхемаКомпоновкиДанных" id="f7b899b1-c4e7-4eb9-b756-b6d63dab61b3" configVersion="aa9101392560ec4eb1c9e93791c7856200000000"/>
-		<Metadata name="Report.КонтрольПроверкиМатериалов.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="f7b899b1-c4e7-4eb9-b756-b6d63dab61b3.0" configVersion="4014b9954299ea49b787988e9147ee5a00000000"/>
-		<Metadata name="Report.ОбеспеченностьМоделейДокументацией" id="ae6b9614-39ad-420a-afbf-08a821875ef0" configVersion="5ead475607d8fe4baa207238753997d800000000"/>
-		<Metadata name="Report.ОбеспеченностьМоделейДокументацией.Template.ОсновнаяСхемаКомпоновкиДанных" id="60a9c1ff-48eb-4ce7-8e5d-8abf14a18a4f" configVersion="dc1a142aeec9de46a6df19bd24a6c22100000000"/>
-		<Metadata name="Report.ОбеспеченностьМоделейДокументацией.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="60a9c1ff-48eb-4ce7-8e5d-8abf14a18a4f.0" configVersion="fbfd22a87bc66c4f9ba86f4219a7c18300000000"/>
-		<Metadata name="Subsystem.Администрирование" id="d8a4acd5-d3cc-4b38-8d71-0fb0284ee3a3" configVersion="6d4ebe588c81864cab3532807e8a278000000000"/>
-		<Metadata name="Subsystem.БиблиотекаДокументов" id="a4cd08f8-dadc-4207-b054-43d3906523dd" configVersion="cd07a23b9b8b8440a867d247f82b5ef300000000"/>
-		<Metadata name="Subsystem.КаталогОборудования" id="a475e567-b22c-4794-8eaf-b8c749883b90" configVersion="7d81f16c631f4b4d86698b4737ca9bd200000000"/>
-		<Metadata name="Subsystem.УчетФонда" id="ca9c3414-ec2f-4cdc-b331-45e31ef212cd" configVersion="e00f1facae47ad469b498848697e33a600000000"/>
+		<Metadata name="Language.Русский" id="90947e11-1407-4f1a-9bf8-35a69a700a9c" configVersion="4a69defc9f7a714d8693bb2cc1b1a78600000000"/>
+		<Metadata name="Report.ИсторияПроверокМатериалов" id="9ff73d36-3126-46c8-88cf-314e9407d824" configVersion="882873459688bc46bf3e85820ca9a27e00000000"/>
+		<Metadata name="Report.ИсторияПроверокМатериалов.Template.ОсновнаяСхемаКомпоновкиДанных" id="8d250f64-38d1-4579-adce-0168223aebbf" configVersion="cb6db78eea6c244a92777f3a9ec836fa00000000"/>
+		<Metadata name="Report.ИсторияПроверокМатериалов.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="8d250f64-38d1-4579-adce-0168223aebbf.0" configVersion="edc5e4e3418c9f4d987b5e585e41338100000000"/>
+		<Metadata name="Report.КаталогТехническихМатериалов" id="85d8a27b-d16d-43db-b3d7-865ac773dc4b" configVersion="88d7019b9c9ee8489f68ed1ded71c44f00000000"/>
+		<Metadata name="Report.КаталогТехническихМатериалов.Template.ОсновнаяСхемаКомпоновкиДанных" id="555b85f4-6c1a-451d-b16f-3617021cb315" configVersion="b0edd2e999f8664795aa8dfd3fc73a9400000000"/>
+		<Metadata name="Report.КаталогТехническихМатериалов.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="555b85f4-6c1a-451d-b16f-3617021cb315.0" configVersion="5421e172e03db44e87b38da4386b844700000000"/>
+		<Metadata name="Report.КонтрольПроверкиМатериалов" id="b9bbb3e8-b2cb-4d9f-9565-ac1b062e4bfc" configVersion="12286670941a254da07db1cb9b4ea23700000000"/>
+		<Metadata name="Report.КонтрольПроверкиМатериалов.Template.ОсновнаяСхемаКомпоновкиДанных" id="f7b899b1-c4e7-4eb9-b756-b6d63dab61b3" configVersion="8fd4fca3c6dd4c428678e33537bd38f300000000"/>
+		<Metadata name="Report.КонтрольПроверкиМатериалов.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="f7b899b1-c4e7-4eb9-b756-b6d63dab61b3.0" configVersion="7c5bc424ba21a14c88f4455ec4eba0a500000000"/>
+		<Metadata name="Report.ОбеспеченностьМоделейДокументацией" id="ae6b9614-39ad-420a-afbf-08a821875ef0" configVersion="f3b7eeda7cbda549bd67b4f49644756f00000000"/>
+		<Metadata name="Report.ОбеспеченностьМоделейДокументацией.Template.ОсновнаяСхемаКомпоновкиДанных" id="60a9c1ff-48eb-4ce7-8e5d-8abf14a18a4f" configVersion="01d99219ea51e64492d81c7874644ea800000000"/>
+		<Metadata name="Report.ОбеспеченностьМоделейДокументацией.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="60a9c1ff-48eb-4ce7-8e5d-8abf14a18a4f.0" configVersion="011015577967f64799485f6db18184b900000000"/>
+		<Metadata name="Subsystem.Администрирование" id="d8a4acd5-d3cc-4b38-8d71-0fb0284ee3a3" configVersion="4c60cd1efc9438488bc9e77d013c95c000000000"/>
+		<Metadata name="Subsystem.БиблиотекаДокументов" id="a4cd08f8-dadc-4207-b054-43d3906523dd" configVersion="664ef98e9f1680458ced8c9b698ebefd00000000"/>
+		<Metadata name="Subsystem.КаталогОборудования" id="a475e567-b22c-4794-8eaf-b8c749883b90" configVersion="f870c03c0afbc84c81af0f7f6928844600000000"/>
+		<Metadata name="Subsystem.УчетФонда" id="ca9c3414-ec2f-4cdc-b331-45e31ef212cd" configVersion="bdf0f918f0385343ac472cc0cdb520a300000000"/>
 	</ConfigVersions>
 </ConfigDumpInfo>

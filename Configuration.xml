@@ -222,6 +222,7 @@
 			<Catalog>Контрагенты</Catalog>
 			<Catalog>МестаХранения</Catalog>
 			<Document>ПроверкаМатериала</Document>
+			<Document>ПоступлениеФонда</Document>
 			<Enum>СтатусыПроверкиМатериалов</Enum>
 			<Report>КаталогТехническихМатериалов</Report>
 			<Report>ОбеспеченностьМоделейДокументацией</Report>
