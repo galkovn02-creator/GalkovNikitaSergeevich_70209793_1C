@@ -219,6 +219,8 @@
 			<Catalog>ИсточникиМатериалов</Catalog>
 			<Catalog>Подразделения</Catalog>
 			<Catalog>Сотрудники</Catalog>
+			<Catalog>Контрагенты</Catalog>
+			<Catalog>МестаХранения</Catalog>
 			<Document>ПроверкаМатериала</Document>
 			<Enum>СтатусыПроверкиМатериалов</Enum>
 			<Report>КаталогТехническихМатериалов</Report>
