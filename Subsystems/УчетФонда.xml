@@ -25,6 +25,7 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Document.ВозвратФонда</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Document.ИнвентаризацияФонда</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Report.МатериалыУСотрудников</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Report.ДвижениеФонда</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>

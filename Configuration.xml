@@ -238,6 +238,7 @@
 			<Document>ИнвентаризацияФонда</Document>
 			<Report>ОстаткиФонда</Report>
 			<Report>МатериалыУСотрудников</Report>
+			<Report>ДвижениеФонда</Report>
 			<AccumulationRegister>ОстаткиФонда</AccumulationRegister>
 			<AccumulationRegister>МатериалыУСотрудников</AccumulationRegister>
 			<AccumulationRegister>ОборотыФонда</AccumulationRegister>
