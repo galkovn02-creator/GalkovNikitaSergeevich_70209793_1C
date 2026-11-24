@@ -214,6 +214,7 @@
 			<Role>СпециалистБиблиотеки</Role>
 			<Role>ЧтениеБиблиотеки</Role>
 			<CommonModule>ПроверкиМатериаловСервер</CommonModule>
+			<CommonModule>ПечатьФондаСервер</CommonModule>
 			<Catalog>Бренды</Catalog>
 			<Catalog>ВидыОборудования</Catalog>
 			<Catalog>МоделиОборудования</Catalog>
