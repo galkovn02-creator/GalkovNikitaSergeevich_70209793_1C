@@ -16,6 +16,8 @@
 			<Picture/>
 			<Content>
 				<xr:Item xsi:type="xr:MDObjectRef">Report.КонтрольРабочихПроцессов</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ИнтеграционныеМаршруты</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Report.ПланИнтеграции</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>

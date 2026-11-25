@@ -236,6 +236,7 @@
 			<DataProcessor>ПоискТехническихМатериалов</DataProcessor>
 			<Catalog>Контрагенты</Catalog>
 			<Catalog>МестаХранения</Catalog>
+			<Catalog>ИнтеграционныеМаршруты</Catalog>
 			<Document>ПоступлениеФонда</Document>
 			<Document>ВыдачаФонда</Document>
 			<Document>ВозвратФонда</Document>
@@ -245,6 +246,7 @@
 			<Report>ДвижениеФонда</Report>
 			<Report>СводныйКонтрольФонда</Report>
 			<Report>КонтрольРабочихПроцессов</Report>
+			<Report>ПланИнтеграции</Report>
 			<AccumulationRegister>ОстаткиФонда</AccumulationRegister>
 			<AccumulationRegister>МатериалыУСотрудников</AccumulationRegister>
 			<AccumulationRegister>ОборотыФонда</AccumulationRegister>
