@@ -244,6 +244,7 @@
 			<Report>МатериалыУСотрудников</Report>
 			<Report>ДвижениеФонда</Report>
 			<Report>СводныйКонтрольФонда</Report>
+			<Report>КонтрольРабочихПроцессов</Report>
 			<AccumulationRegister>ОстаткиФонда</AccumulationRegister>
 			<AccumulationRegister>МатериалыУСотрудников</AccumulationRegister>
 			<AccumulationRegister>ОборотыФонда</AccumulationRegister>
