@@ -229,6 +229,7 @@
 			<Enum>ЭтапыОбработкиМатериала</Enum>
 			<Enum>ВидыОбращенийПоФонду</Enum>
 			<Enum>ЭтапыОбращенияПоФонду</Enum>
+			<Enum>КритичностьРабот</Enum>
 			<Report>КаталогТехническихМатериалов</Report>
 			<Report>ОбеспеченностьМоделейДокументацией</Report>
 			<Report>КонтрольПроверкиМатериалов</Report>
@@ -237,6 +238,7 @@
 			<Catalog>Контрагенты</Catalog>
 			<Catalog>МестаХранения</Catalog>
 			<Catalog>ИнтеграционныеМаршруты</Catalog>
+			<Catalog>РегламентыПоддержки</Catalog>
 			<Document>ПоступлениеФонда</Document>
 			<Document>ВыдачаФонда</Document>
 			<Document>ВозвратФонда</Document>
@@ -247,6 +249,7 @@
 			<Report>СводныйКонтрольФонда</Report>
 			<Report>КонтрольРабочихПроцессов</Report>
 			<Report>ПланИнтеграции</Report>
+			<Report>ПланТехническойПоддержки</Report>
 			<AccumulationRegister>ОстаткиФонда</AccumulationRegister>
 			<AccumulationRegister>МатериалыУСотрудников</AccumulationRegister>
 			<AccumulationRegister>ОборотыФонда</AccumulationRegister>
