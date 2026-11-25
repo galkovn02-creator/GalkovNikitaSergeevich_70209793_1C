@@ -225,6 +225,8 @@
 			<Catalog>Сотрудники</Catalog>
 			<Document>ПроверкаМатериала</Document>
 			<Enum>СтатусыПроверкиМатериалов</Enum>
+			<Enum>СтатусыРабочихПроцессов</Enum>
+			<Enum>ЭтапыОбработкиМатериала</Enum>
 			<Report>КаталогТехническихМатериалов</Report>
 			<Report>ОбеспеченностьМоделейДокументацией</Report>
 			<Report>КонтрольПроверкиМатериалов</Report>
@@ -243,6 +245,8 @@
 			<AccumulationRegister>ОстаткиФонда</AccumulationRegister>
 			<AccumulationRegister>МатериалыУСотрудников</AccumulationRegister>
 			<AccumulationRegister>ОборотыФонда</AccumulationRegister>
+			<BusinessProcess>ОбработкаТехническогоМатериала</BusinessProcess>
+			<Task>ЗадачаОбработкиМатериала</Task>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>
