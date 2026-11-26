@@ -1,0 +1,97 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<DataCompositionSchema xmlns="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcscom="http://v8.1c.ru/8.1/data-composition-system/common" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<dataSource>
+		<name>ИсточникДанных1</name>
+		<dataSourceType>Local</dataSourceType>
+	</dataSource>
+	<dataSet xsi:type="DataSetQuery">
+		<name>Данные</name>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Проверка</dataPath>
+			<field>Проверка</field>
+			<valueType>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>100</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</valueType>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Найдено</dataPath>
+			<field>Найдено</field>
+			<valueType>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</valueType>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Результат</dataPath>
+			<field>Результат</field>
+			<valueType>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>30</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</valueType>
+		</field>
+		<dataSource>ИсточникДанных1</dataSource>
+		<query>ВЫБРАТЬ "Материалы без исходной ссылки" КАК Проверка, КОЛИЧЕСТВО(*) КАК Найдено, ВЫБОР КОГДА КОЛИЧЕСТВО(*) = 0 ТОГДА "Норма" ИНАЧЕ "Требует внимания" КОНЕЦ КАК Результат ИЗ Справочник.ТехническиеМатериалы КАК Данные ГДЕ НЕ Данные.ПометкаУдаления И Данные.СсылкаНаОригинал = ""
+ОБЪЕДИНИТЬ ВСЕ
+ВЫБРАТЬ "Материалы без имени файла", КОЛИЧЕСТВО(*), ВЫБОР КОГДА КОЛИЧЕСТВО(*) = 0 ТОГДА "Норма" ИНАЧЕ "Требует внимания" КОНЕЦ ИЗ Справочник.ТехническиеМатериалы КАК Данные ГДЕ НЕ Данные.ПометкаУдаления И Данные.ИмяФайла = ""
+ОБЪЕДИНИТЬ ВСЕ
+ВЫБРАТЬ "Просроченные проверки", КОЛИЧЕСТВО(*), ВЫБОР КОГДА КОЛИЧЕСТВО(*) = 0 ТОГДА "Норма" ИНАЧЕ "Требует внимания" КОНЕЦ ИЗ Справочник.ГрафикАктуальностиМатериалов КАК Данные ГДЕ НЕ Данные.ПометкаУдаления И Данные.Активен И Данные.СледующаяПроверка &lt; НАЧАЛОПЕРИОДА(&amp;ТекущаяДата, ДЕНЬ)
+ОБЪЕДИНИТЬ ВСЕ
+ВЫБРАТЬ "График без ответственного", КОЛИЧЕСТВО(*), ВЫБОР КОГДА КОЛИЧЕСТВО(*) = 0 ТОГДА "Норма" ИНАЧЕ "Требует внимания" КОНЕЦ ИЗ Справочник.ГрафикАктуальностиМатериалов КАК Данные ГДЕ НЕ Данные.ПометкаУдаления И Данные.Ответственный = ЗНАЧЕНИЕ(Справочник.Сотрудники.ПустаяСсылка)
+ОБЪЕДИНИТЬ ВСЕ
+ВЫБРАТЬ "Просроченные уведомления", КОЛИЧЕСТВО(*), ВЫБОР КОГДА КОЛИЧЕСТВО(*) = 0 ТОГДА "Норма" ИНАЧЕ "Требует внимания" КОНЕЦ ИЗ Справочник.УведомленияОтветственным КАК Данные ГДЕ НЕ Данные.ПометкаУдаления И Данные.Статус &lt;&gt; "Выполнено" И Данные.Срок &lt; НАЧАЛОПЕРИОДА(&amp;ТекущаяДата, ДЕНЬ)
+ОБЪЕДИНИТЬ ВСЕ
+ВЫБРАТЬ "Уведомления без получателя", КОЛИЧЕСТВО(*), ВЫБОР КОГДА КОЛИЧЕСТВО(*) = 0 ТОГДА "Норма" ИНАЧЕ "Требует внимания" КОНЕЦ ИЗ Справочник.УведомленияОтветственным КАК Данные ГДЕ НЕ Данные.ПометкаУдаления И Данные.Получатель = ЗНАЧЕНИЕ(Справочник.Сотрудники.ПустаяСсылка)</query>
+	</dataSet>
+	<parameter>
+		<name>ТекущаяДата</name>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>Date</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>false</useRestriction>
+	</parameter>
+	<settingsVariant>
+		<dcsset:name>Основной</dcsset:name>
+		<dcsset:presentation xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Диагностика технической библиотеки</v8:content>
+			</v8:item>
+		</dcsset:presentation>
+		<dcsset:settings xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows">
+			<dcsset:selection>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Проверка</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Найдено</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Результат</dcsset:field>
+				</dcsset:item>
+			</dcsset:selection>
+			<dcsset:item xsi:type="dcsset:StructureItemGroup">
+				<dcsset:order>
+					<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+				</dcsset:order>
+				<dcsset:selection>
+					<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+				</dcsset:selection>
+			</dcsset:item>
+		</dcsset:settings>
+	</settingsVariant>
+</DataCompositionSchema>

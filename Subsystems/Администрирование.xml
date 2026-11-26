@@ -27,6 +27,7 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.УведомленияОтветственным</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Report.КонтрольУведомлений</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Report.ПанельРуководителяБиблиотеки</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Report.ДиагностикаТехническойБиблиотеки</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>

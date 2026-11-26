@@ -257,6 +257,7 @@
 			<Report>ЖурналИзмененийМатериалов</Report>
 			<Report>КонтрольУведомлений</Report>
 			<Report>ПанельРуководителяБиблиотеки</Report>
+			<Report>ДиагностикаТехническойБиблиотеки</Report>
 			<AccumulationRegister>ОстаткиФонда</AccumulationRegister>
 			<AccumulationRegister>МатериалыУСотрудников</AccumulationRegister>
 			<AccumulationRegister>ОборотыФонда</AccumulationRegister>
