@@ -360,6 +360,17 @@
 		</right>
 	</object>
 	<object>
+		<name>Report.ПанельРуководителяБиблиотеки</name>
+		<right>
+			<name>Use</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Task.ЗадачаОбработкиМатериала</name>
 		<right>
 			<name>Read</name>
