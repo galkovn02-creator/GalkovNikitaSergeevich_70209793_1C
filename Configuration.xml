@@ -239,6 +239,7 @@
 			<Catalog>МестаХранения</Catalog>
 			<Catalog>ИнтеграционныеМаршруты</Catalog>
 			<Catalog>РегламентыПоддержки</Catalog>
+			<Catalog>ГрафикАктуальностиМатериалов</Catalog>
 			<Document>ПоступлениеФонда</Document>
 			<Document>ВыдачаФонда</Document>
 			<Document>ВозвратФонда</Document>
@@ -250,6 +251,7 @@
 			<Report>КонтрольРабочихПроцессов</Report>
 			<Report>ПланИнтеграции</Report>
 			<Report>ПланТехническойПоддержки</Report>
+			<Report>КонтрольСроковАктуальности</Report>
 			<AccumulationRegister>ОстаткиФонда</AccumulationRegister>
 			<AccumulationRegister>МатериалыУСотрудников</AccumulationRegister>
 			<AccumulationRegister>ОборотыФонда</AccumulationRegister>
