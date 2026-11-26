@@ -30,6 +30,17 @@
 		</right>
 	</object>
 	<object>
+		<name>Report.КонтрольУведомлений</name>
+		<right>
+			<name>Use</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Catalog.ВидыДокументации</name>
 		<right>
 			<name>Read</name>
@@ -483,6 +494,21 @@
 	</object>
 	<object>
 		<name>Catalog.МестаХранения</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>InputByString</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Catalog.УведомленияОтветственным</name>
 		<right>
 			<name>Read</name>
 			<value>true</value>
