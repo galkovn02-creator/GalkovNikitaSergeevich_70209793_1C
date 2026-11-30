@@ -244,6 +244,7 @@
 			<Catalog>УведомленияОтветственным</Catalog>
 			<Catalog>КатегорииМатериалов</Catalog>
 			<Catalog>СерииОборудования</Catalog>
+			<Catalog>ТипыНеисправностей</Catalog>
 			<Document>ПоступлениеФонда</Document>
 			<Document>ВыдачаФонда</Document>
 			<Document>ВозвратФонда</Document>
