@@ -243,6 +243,7 @@
 			<Catalog>ИсторияИзмененийМатериалов</Catalog>
 			<Catalog>УведомленияОтветственным</Catalog>
 			<Catalog>КатегорииМатериалов</Catalog>
+			<Catalog>СерииОборудования</Catalog>
 			<Document>ПоступлениеФонда</Document>
 			<Document>ВыдачаФонда</Document>
 			<Document>ВозвратФонда</Document>
