@@ -242,6 +242,7 @@
 			<Catalog>ГрафикАктуальностиМатериалов</Catalog>
 			<Catalog>ИсторияИзмененийМатериалов</Catalog>
 			<Catalog>УведомленияОтветственным</Catalog>
+			<Catalog>КатегорииМатериалов</Catalog>
 			<Document>ПоступлениеФонда</Document>
 			<Document>ВыдачаФонда</Document>
 			<Document>ВозвратФонда</Document>
