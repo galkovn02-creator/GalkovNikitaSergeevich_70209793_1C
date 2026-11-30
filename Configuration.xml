@@ -246,6 +246,7 @@
 			<Catalog>СерииОборудования</Catalog>
 			<Catalog>ТипыНеисправностей</Catalog>
 			<Catalog>ОбъектыЭксплуатации</Catalog>
+			<Catalog>СервисныеОрганизации</Catalog>
 			<Document>ПоступлениеФонда</Document>
 			<Document>ВыдачаФонда</Document>
 			<Document>ВозвратФонда</Document>
