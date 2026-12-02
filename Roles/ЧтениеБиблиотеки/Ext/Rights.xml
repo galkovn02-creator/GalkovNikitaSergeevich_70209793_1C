@@ -97,6 +97,21 @@
 		</right>
 	</object>
 	<object>
+		<name>Document.АктАктуализацииМатериала</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>InputByString</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Report.ПланИнтеграции</name>
 		<right>
 			<name>Use</name>
