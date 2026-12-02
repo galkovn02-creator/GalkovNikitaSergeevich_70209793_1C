@@ -255,6 +255,7 @@
 			<Document>АктАктуализацииМатериала</Document>
 			<Document>ПеремещениеФонда</Document>
 			<Document>СписаниеФонда</Document>
+			<Document>ЗаявкаНаСервисноеОбслуживание</Document>
 			<Report>ОстаткиФонда</Report>
 			<Report>МатериалыУСотрудников</Report>
 			<Report>ДвижениеФонда</Report>
