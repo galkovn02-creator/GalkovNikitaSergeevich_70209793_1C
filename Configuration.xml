@@ -215,6 +215,7 @@
 			<Role>ЧтениеБиблиотеки</Role>
 			<CommonModule>ПроверкиМатериаловСервер</CommonModule>
 			<CommonModule>ПечатьФондаСервер</CommonModule>
+			<Constant>НаименованиеОрганизации</Constant>
 			<Catalog>Бренды</Catalog>
 			<Catalog>ВидыОборудования</Catalog>
 			<Catalog>МоделиОборудования</Catalog>
