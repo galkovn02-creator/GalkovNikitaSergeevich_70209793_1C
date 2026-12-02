@@ -31,6 +31,7 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Task.ЗадачаПоФонду</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ОбъектыЭксплуатации</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Document.ПеремещениеФонда</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.СписаниеФонда</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>
