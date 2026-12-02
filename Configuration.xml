@@ -216,6 +216,7 @@
 			<CommonModule>ПроверкиМатериаловСервер</CommonModule>
 			<CommonModule>ПечатьФондаСервер</CommonModule>
 			<Constant>НаименованиеОрганизации</Constant>
+			<Constant>ПериодПроверкиМатериаловДней</Constant>
 			<Catalog>Бренды</Catalog>
 			<Catalog>ВидыОборудования</Catalog>
 			<Catalog>МоделиОборудования</Catalog>
