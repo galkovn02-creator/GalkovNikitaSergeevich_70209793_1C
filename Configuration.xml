@@ -253,6 +253,7 @@
 			<Document>ИнвентаризацияФонда</Document>
 			<Document>ЗаявкаНаДобавлениеМатериала</Document>
 			<Document>АктАктуализацииМатериала</Document>
+			<Document>ПеремещениеФонда</Document>
 			<Report>ОстаткиФонда</Report>
 			<Report>МатериалыУСотрудников</Report>
 			<Report>ДвижениеФонда</Report>
