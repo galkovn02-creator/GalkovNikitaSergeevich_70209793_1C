@@ -27,6 +27,7 @@
 				<xr:Item xsi:type="xr:MDObjectRef">BusinessProcess.ОбработкаТехническогоМатериала</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Task.ЗадачаОбработкиМатериала</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.КатегорииМатериалов</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ЗаявкаНаДобавлениеМатериала</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>

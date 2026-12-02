@@ -251,6 +251,7 @@
 			<Document>ВыдачаФонда</Document>
 			<Document>ВозвратФонда</Document>
 			<Document>ИнвентаризацияФонда</Document>
+			<Document>ЗаявкаНаДобавлениеМатериала</Document>
 			<Report>ОстаткиФонда</Report>
 			<Report>МатериалыУСотрудников</Report>
 			<Report>ДвижениеФонда</Report>

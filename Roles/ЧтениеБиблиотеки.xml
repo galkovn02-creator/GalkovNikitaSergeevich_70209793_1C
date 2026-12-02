@@ -9,7 +9,7 @@
 					<v8:content>Чтение библиотеки</v8:content>
 				</v8:item>
 			</Synonym>
-			<Comment>Просмотр каталога, рабочих процессов, документов и отчётов без изменения данных.</Comment>
+			<Comment>Просмотр каталога, документов и отчётов без изменения данных.</Comment>
 		</Properties>
 	</Role>
 </MetaDataObject>
